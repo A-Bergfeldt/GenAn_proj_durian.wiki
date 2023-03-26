@@ -21,8 +21,8 @@ The project plan is a summary of intended steps that will be taken in this proje
 3. Correction of PacBio assembly using Illumina reads using Pilon
 
 **3. Assembly quality assessment**
-1.Quality assessment of the genome assembly using QUAST
-2.Evaluation of assembly completeness using BUSCO
+1. Quality assessment of the genome assembly using QUAST
+2. Evaluation of assembly completeness using BUSCO
 
 **4. Structural and functional annotation**
 1. Structural annotation of the genome assembly using MAKER
@@ -38,20 +38,16 @@ The project plan is a summary of intended steps that will be taken in this proje
 
 ---
 
-Deliverables:
+### Deliverables:
 
-High-quality draft genome assembly of the Durio zibethinus Musang King cultivar
-Transcriptome assembly and gene expression quantification data for different plant organs from two Durio zibethinus cultivars
+Draft genome assembly of the Durio zibethinus Musang King cultivar
 Structural and functional annotation of the genome assembly
-Differential expression analysis of genes in different plant organs from two Durio zibethinus cultivars
-Risks and Mitigation:
 
-Risk: Low quality of sequencing data
-Mitigation: Perform extensive quality control and trimming of the sequencing data to remove low quality reads and minimize errors
-Risk: Technical difficulties with the genome assembly
-Mitigation: Use multiple assembly programs and evaluate the quality of the assemblies using multiple metrics to ensure a high-quality assembly is obtained
-Risk: Insufficient resources for transcriptome sequencing and analysis
-Mitigation: Optimize the sequencing strategy and prioritize analysis based on scientific objectives and available resources
+Transcriptome assembly and gene expression quantification data for different plant organs from two Durio zibethinus cultivars
+Differential expression analysis of genes in different plant organs from two Durio zibethinus cultivars
+
+---
+
 Expected Outcomes:
 
 A high-quality draft genome assembly of the Durio zibethinus Musang King cultivar
