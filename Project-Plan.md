@@ -46,7 +46,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 ### Deliverables:
 Genome assembly:
 * Draft genome assembly of the Durio zibethinus Musang King cultivar
-* Structural and functional annotation of the genome assembly.
+* Structural and functional annotation of the genome assembly
 
 Transcriptomic analysis:
 * Transcriptome assembly and gene expression quantification data for different plant organs from two Durio zibethinus cultivars
@@ -54,8 +54,8 @@ Transcriptomic analysis:
 
 ---
 
-Expected Outcomes:
+#### Expected Outcomes:
 
-A high-quality draft genome assembly of the Durio zibethinus Musang King cultivar
-Insights into the genetic basis of phenotypic differences between different Durio zibethinus cultivars
-Identification of candidate genes involved in important agronomic traits in Durio zibethinus
+*A high-quality draft genome assembly of the Durio zibethinus Musang King cultivar
+*Insights into the genetic basis of phenotypic differences between different Durio zibethinus cultivars
+*Identification of candidate genes involved in important agronomic traits in Durio zibethinus
