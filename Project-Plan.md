@@ -18,15 +18,15 @@ The project plan is a summary of intended steps that will be taken in this proje
 **2. Genome assembly of PacBio reads**
 1. Assembly of PacBio reads using Canu
 2. Polishing of PacBio assembly using Arrow
-3. Correction of PacBio assembly using Illumina reads using Pilon
+3. Detect and mask repeats with RepeatMasker
+4. Correction of PacBio assembly using Illumina reads using Pilon
 
 **3. Assembly quality assessment**
 1. Quality assessment of the genome assembly using QUAST
-2. Evaluation of assembly completeness using BUSCO
 
 **4. Structural and functional annotation**
-1. Structural annotation of the genome assembly using MAKER
-2. Functional annotation of the genome using InterProScan and Blast2GO
+1. Structural annotation of the genome assembly using BRAKER
+2. Functional annotation of the genome using Blast2GO
 
 #### **Transcriptomic analysis**
 **1. Differential expression analyses**
@@ -37,14 +37,20 @@ The project plan is a summary of intended steps that will be taken in this proje
 5. Gene ontology and pathway analysis of differentially expressed genes using Blast2GO and KEGG
 
 ---
+### Potential bottlenecks
+* Step 2.1 of the draft genome assembly involving Canu is estimated to take ~17 hours. Making sure that the code for this step works before submitting the batch job is essential in order to not waste several days of working time.
+* The other step that might take al ot of time if everything does not go smoothly is step step 1.2 of the transcriptomic analysis. It is estimated that Trinity will run for approximately 5.5 hours. For the same reasons to why running Canu can be problematic if the code does not work, Trinity can be a bottleneck too.
+ 
+---
 
 ### Deliverables:
+Genome assembly:
+* Draft genome assembly of the Durio zibethinus Musang King cultivar
+* Structural and functional annotation of the genome assembly.
 
-Draft genome assembly of the Durio zibethinus Musang King cultivar
-Structural and functional annotation of the genome assembly
-
-Transcriptome assembly and gene expression quantification data for different plant organs from two Durio zibethinus cultivars
-Differential expression analysis of genes in different plant organs from two Durio zibethinus cultivars
+Transcriptomic analysis:
+* Transcriptome assembly and gene expression quantification data for different plant organs from two Durio zibethinus cultivars
+* Differential expression analysis of genes in different plant organs from two Durio zibethinus cultivars
 
 ---
 
