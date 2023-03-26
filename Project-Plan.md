@@ -56,6 +56,6 @@ Transcriptomic analysis:
 
 #### Expected Outcomes:
 
-*A high-quality draft genome assembly of the Durio zibethinus Musang King cultivar
-*Insights into the genetic basis of phenotypic differences between different Durio zibethinus cultivars
-*Identification of candidate genes involved in important agronomic traits in Durio zibethinus
+* A high-quality draft genome assembly of the Durio zibethinus Musang King cultivar
+* Insights into the genetic basis of phenotypic differences between different Durio zibethinus cultivars
+* Identification of candidate genes involved in important agronomic traits in Durio zibethinus
