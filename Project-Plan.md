@@ -11,8 +11,8 @@ The project plan is a summary of intended steps that will be taken in this proje
 ### Methodology:
 #### **Draft Genome Assembly**
 **1. Reads preprocessing**
-1. Quality control of PacBio and Illumina reads using FastQC
-2. Trimming of PacBio and Illumina reads using Trimmomatic
+1. Quality control of Illumina reads using FastQC
+2. Trimming of Illumina reads using Trimmomatic
 3. Quality check of trimmed reads using FastQC
 
 **2. Genome assembly of PacBio reads**
