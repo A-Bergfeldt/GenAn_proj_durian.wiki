@@ -1,5 +1,3 @@
-# Project Diary
-
 ## The project diary is a summarized description of what was done on what day.
 
 The following table contains the entries of the project diary: 
