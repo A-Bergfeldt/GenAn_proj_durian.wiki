@@ -17,9 +17,8 @@ The project plan is a summary of intended steps that will be taken in this proje
 
 **2. Genome assembly of PacBio reads**
 1. Assembly of PacBio reads using Canu
-2. Polishing of PacBio assembly using Arrow
-3. Detect and mask repeats with RepeatMasker
-4. Correction of PacBio assembly using Illumina reads using Pilon
+2. Detect and mask repeats with RepeatMasker
+3. Correction of PacBio assembly using Illumina reads using Pilon
 
 **3. Assembly quality assessment**
 1. Quality assessment of the genome assembly using QUAST
@@ -37,6 +36,23 @@ The project plan is a summary of intended steps that will be taken in this proje
 5. Gene ontology and pathway analysis of differentially expressed genes using Blast2GO and KEGG
 
 ---
+
+### Time-plan
+
+| **Week** | **To be done**| **Estimated time** (including runtime) | To be done in parallel with: | Comments |
+| ----------- | ----------- | ----------- |----------- |----------- |
+| 13| Finish project plan | 6 h | - | - |
+| | Plan and create directory structure | 4 h | Canu runs | - |
+| | Start Canu runs| 40 h | Directory structure | Prepare for at least 1 failed run |
+| 14 | Finish Canu runs if needed | ? | - | If not needed --> take a break (Easter)|
+| 15 | Run RepeatMasker on Canu data | ? | Pre-pro Illumina | No info about runtime in manual, do this early to avoid bottleneck |
+| | Preprocessing of Illumina reads | 5 h (?)| RepeatMasker runs | This might not be needed, check with TA |
+| | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
+
+
+
+---
+
 ### Potential bottlenecks
 * Step 2.1 of the draft genome assembly involving Canu is estimated to take ~17 hours. Making sure that the code for this step works before submitting the batch job is essential in order to not waste several days of working time.
 * The other step that might take a lot of time if everything does not go smoothly is step step 1.2 of the transcriptomic analysis. It is estimated that Trinity will run for ~5.5 hours. For the same reasons to why running Canu can be problematic if the code does not work, Trinity can be a bottleneck too.
