@@ -31,9 +31,8 @@ The project plan is a summary of intended steps that will be taken in this proje
 **1. Differential expression analyses**
 1. Quality control of transcriptome reads using FastQC
 2. Assembly of transcriptome reads using Trinity
-3. Quantification of gene expression using RSEM
-4. Identification of differentially expressed genes using DESeq2
-5. Gene ontology and pathway analysis of differentially expressed genes using Blast2GO and KEGG
+3. Identification of differentially expressed genes using DESeq2
+4. Gene ontology and pathway analysis of differentially expressed genes using Blast2GO and KEGG
 
 ---
 
@@ -49,8 +48,15 @@ The project plan is a summary of intended steps that will be taken in this proje
 | | Preprocessing of Illumina reads | 5 h (?)| RepeatMasker runs | This might not be needed, check with TA |
 | | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
 | | QUAST - QC |  1 h | - | Have margin so that runs can be redone if results are bad |
-| 16 |
-
+| 16 | BRAKER runs | ? (10 h) | - | Planned to take the whole of 18/4 |
+| | Blast2GO | ? | - | Planned to take all of 19/4 | 
+| 17 | RNA QC --> fastQC | 1 h | - | - |
+| | Trinity | 7 h | - | Start run on 25/4 |
+| | DESeq2 | ? | - | Unclear on time to finish, calculated to take all of 26/4
+| 18 | Pathway analysis | ? | - | KEGG and Blast2GO for pathway analysis |
+| | Presentation | - | - | Prepare presentation if results are ready, otherwise there is time to spare | 
+| 19 | Extra time | - | - |If plan needs to be skewed or steps added extra time exists |
+| 20 | Deadline | - | - | Last day to hand in presentation 17/5 |
 
 
 ---
