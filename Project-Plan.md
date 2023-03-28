@@ -48,6 +48,8 @@ The project plan is a summary of intended steps that will be taken in this proje
 | 15 | Run RepeatMasker on Canu data | ? | Pre-pro Illumina | No info about runtime in manual, do this early to avoid bottleneck |
 | | Preprocessing of Illumina reads | 5 h (?)| RepeatMasker runs | This might not be needed, check with TA |
 | | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
+| | QUAST - QC |  1 h | - | Have margin so that runs can be redone if results are bad |
+| 16 |
 
 
 
