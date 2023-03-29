@@ -6,3 +6,4 @@ The following table contains the entries of the project diary:
 | 2023-03-26 | Creation of Wiki. Added The home page and the "Project Diary" page. Started work on the project plan. |
 | 2023-03-27 | Continued work on project plan|
 | 2023-03-28 | Finishing touches on project plan before lab session 29/3 |
+| 2023-03-29 | First draft of project plan done |
