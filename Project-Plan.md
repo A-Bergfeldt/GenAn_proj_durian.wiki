@@ -10,30 +10,32 @@ The project plan is a summary of intended steps that will be taken in this proje
  
 ### Methodology:
 #### **Draft Genome Assembly**
-**1. Reads preprocessing**
+**1. Reads preprocessing** - OPTIONAL
 1. Quality control of Illumina reads using FastQC
 2. Trimming of Illumina reads using Trimmomatic
 3. Quality check of trimmed reads using FastQC
 
 **2. Genome assembly of PacBio reads**
 1. Assembly of PacBio reads using Canu
-2. Polishing of PacBio assembly using Arrow
+2. Polishing of PacBio assembly using Arrow - OPTIONAL
 3. Detect and mask repeats with RepeatMasker 
-4. Correction of PacBio assembly using Illumina reads using Pilon
+4. Align Illumina reads to genome using BWA
+4. Correction of PacBio assembly using Illumina reads using Pilon, and BAM file from 2.4
 
 **3. Assembly quality assessment**
 1. Quality assessment of the genome assembly using QUAST
 
-**4. Structural and functional annotation**
-1. Structural annotation of the genome assembly using BRAKER
+**4. Structural and functional annotation** (This is done after 1.2 of Transcriptomic Analysis)
+1. Structural annotation of the genome assembly using BRAKER 
 2. Functional annotation of the genome using Blast2GO
 
 #### **Transcriptomic analysis**
 **1. Differential expression analyses**
 1. Quality control of transcriptome reads using FastQC
 2. Assembly of transcriptome reads using Trinity
-3. Identification of differentially expressed genes using DESeq2
-4. Gene ontology and pathway analysis of differentially expressed genes using Blast2GO and KEGG
+3. Align RNA data with STAR
+4. Identification of differentially expressed genes using DESeq2
+5. Gene ontology and pathway analysis of differentially expressed genes using Blast2GO and KEGG
 
 ---
 
@@ -45,17 +47,19 @@ The project plan is a summary of intended steps that will be taken in this proje
 | | Plan and create directory structure | 4 h | Canu runs | - |
 | | Start Canu runs| 40 h | Directory structure | Prepare for at least 1 failed run |
 | 14 | Finish Canu runs if needed | ? | - | If not needed --> take a break (Easter)|
-| 15 | Run Arrow | ? |Pre-pro Illumina | Pre-pro Illumina | - |
+| 15 | Run Arrow | ? |Pre-pro Illumina  | OPTIONAL |
 | | Run RepeatMasker on Canu data | ? | Pre-pro Illumina | No info about runtime in manual, do this early to avoid bottleneck |
-| | Preprocessing of Illumina reads | 5 h (?)| RepeatMasker/Arrow runs | This might not be needed, check with TA |
-| | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
+| | Preprocessing of Illumina reads | 5 h (?)| RepeatMasker/Arrow runs | OPTIONAL |
+| | BWA alignment | 8 h | - | Alignemnt of Illumina reads to PacBio --> BAM file | 
+| 16 | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
 | | QUAST - QC |  1 h | - | Have margin so that runs can be redone if results are bad |
-| 16 | BRAKER runs | ? (10 h) | - | Planned to take the whole of 18/4 |
-| | Blast2GO | ? | - | Planned to take all of 19/4 | 
-| 17 | RNA QC --> fastQC | 1 h | - | - |
-| | Trinity | 7 h | - | Start run on 25/4 |
+| | RNA QC --> fastQC | 1 h | - | - |
+| | Trinity | 7 h | - | Start run on 19/4 --> Must be done before BRAKER | 
+| 17 | BRAKER runs | ? (10 h) | - | Run before end of 25/4 |
+| | Blast2GO | ? | - | Planned to take all of 16/4 | 
+| 18 | STAR alignment 1 h | - | - |
 | | DESeq2 | ? | - | Unclear on time to finish, calculated to take all of 26/4
-| 18 | Pathway analysis | ? | - | KEGG and Blast2GO for pathway analysis |
+| | Pathway analysis | ? | - | Blast2GO (and KEGG) for pathway analysis |
 | | Presentation | - | - | Prepare presentation if results are ready, otherwise there is time to spare | 
 | 19 | Extra time | - | - |If plan needs to be skewed or steps added extra time exists |
 | 20 | Deadline | - | - | Last day to hand in presentation 17/5 |
