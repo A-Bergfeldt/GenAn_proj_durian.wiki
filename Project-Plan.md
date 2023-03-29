@@ -1,10 +1,10 @@
-## What is the project plan?
+## What is the Project Plan?
 The project plan is a summary of intended steps that will be taken in this project. It features a summary of the project and it's goals. Step that have been/ are planned to be taken in order to reach an answer to the formulated goal of the project. Estimates of how long each step will take what of these steps might be bottlenecks, and a general time-frame for when the step should be taken.
 
-# The plan
+# The Plan
 **Project Title**: Draft genome assembly and transcriptomic analysis of Durio zibethinus Musang King cultivar
 
-**Goal with project**: To generate a high-quality draft genome assembly of the Durio zibethinus Musang King cultivar, and to perform transcriptomic analysis to investigate the differential expression of genes in different plant organs from two different Durio zibethinus cultivars.
+**Goal with Project**: To generate a high-quality draft genome assembly of the Durio zibethinus Musang King cultivar, and to perform transcriptomic analysis to investigate the differential expression of genes in different plant organs from two different Durio zibethinus cultivars.
 
 ---
  
@@ -29,7 +29,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 1. Structural annotation of the genome assembly using BRAKER 
 2. Functional annotation of the genome using eggNOG-mapper
 
-#### **Transcriptomic analysis**
+#### **Transcriptomic Analysis**
 **1. Differential expression analyses**
 1. Assembly of transcriptome reads using Trinity
 2. Align RNA data with STAR
@@ -64,12 +64,50 @@ The project plan is a summary of intended steps that will be taken in this proje
 | 20 | Deadline | - | - | Last day to hand in presentation 17/5 |
 
 
----
-
-### Potential bottlenecks
+#### Potential Bottlenecks
 * Step 2.1 of the draft genome assembly involving Canu is estimated to take ~17 hours. Making sure that the code for this step works before submitting the batch job is essential in order to not waste several days of working time.
 * The other step that might take a lot of time if everything does not go smoothly is step step 1.1 of the transcriptomic analysis. It is estimated that Trinity will run for ~5.5 hours. For the same reasons to why running Canu can be problematic if the code does not work, Trinity can be a bottleneck too, as BRAKER cannot be run before Trinity is done.
  
+---
+
+### Sample types
+| Data | Cultivar | Instrument| Tissue |
+| ----------- | ----------- | ----------- |----------- |
+| WGS | Musang King | PacBio RS II | Fruit stalk |
+| WGS |Musang King | Illumina HiSeq 2500 | Fruit stalk |
+| RNA-seq | Monthong Illumina HiSeq 2500 | Aril |
+| RNA-seq |Monthong |Illumina HiSeq 2500 | Aril |
+| RNA-seq | Puang Manee |Illumina HiSeq 2500 | Aril |
+| RNA-seq |Monthong |Illumina HiSeq 2500 | Aril |
+| RNA-seq |Puang Manee |Illumina HiSeq 2500 | Aril |
+| RNA-seq |Puang Manee |Illumina HiSeq 2500 | Aril |
+| RNA-seq |Musang King |Illumina HiSeq 2500 | Aril |
+| RNA-seq |Musang King |Illumina HiSeq 2500 | Stem |
+| RNA-seq |Musang King |Illumina HiSeq 2500 | Leaf |
+| RNA-seq |Musang King |Illumina HiSeq 2500 | Root |
+| RNA-seq |Musang King |Illumina HiSeq 2500 | Aril |
+| RNA-seq |Musang King |Illumina HiSeq 2500 | Aril |
+ 
+
+---
+
+### Data Management Plan
+
+**1. Raw Data**
+1. All raw data is stored on UPPMAX in the project folder, this data is never copied or edited.
+
+**2. Results** (Output data from programs)
+1. Figures are all stored in a separate folder
+2. separate folder for all programs are created, named after the program.
+3. Output files are stored on personal repository on UPPMAX in the format of YYYY-MM-DD-R(RunNumber)
+4. If there are multiple files in the output instead of a file, there will be a folder named YYYY-MM-DD-RunNumber containing all the output from the run. 
+
+**3. Code**
+1. All code that has been run will be stored in folders named after the corresponding program
+
+**4. Logs**
+1. Log files from analysis steps
+
 ---
 
 ### Deliverables:
@@ -83,7 +121,7 @@ Transcriptomic analysis:
 
 ---
 
-#### Expected Outcomes:
+### Expected Outcomes:
 
 * A high-quality draft genome assembly of the Durio zibethinus Musang King cultivar
 * Insights into the genetic basis of phenotypic differences between different Durio zibethinus cultivars
