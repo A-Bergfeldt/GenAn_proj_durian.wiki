@@ -34,8 +34,9 @@ The project plan is a summary of intended steps that will be taken in this proje
 1. Quality control of transcriptome reads using FastQC
 2. Assembly of transcriptome reads using Trinity
 3. Align RNA data with STAR
-4. Identification of differentially expressed genes using DESeq2
-5. Gene ontology and pathway analysis of differentially expressed genes using eggNOG-mapper
+4. Count reads with HTSeq
+5. Identification of differentially expressed genes using DESeq2
+6. Gene ontology and pathway analysis of differentially expressed genes using eggNOG-mapper
 
 ---
 
@@ -58,7 +59,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 | 17 | BRAKER runs | ? (10 h) | - | Run before end of 25/4 |
 | | eggNOG-mapper -> Genome | ? | - | Planned to take all of 16/4 | 
 | 18 | STAR alignment | 1 h | - | - |
-| | DESeq2 | ? | - | Unclear on time to finish, calculated to take all of 26/4
+| | HTseq and DESeq2 | ? | - | Unclear on time to finish, calculated to take all of 26/4
 | | Pathway analysis | ? | - | eggNOG-mapper for pathway analysis |
 | | Presentation | - | - | Prepare presentation if results are ready, otherwise there is time to spare | 
 | 19 | Extra time | - | - |If plan needs to be skewed or steps added extra time exists |
