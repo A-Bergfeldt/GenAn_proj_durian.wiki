@@ -108,6 +108,9 @@ The project plan is a summary of intended steps that will be taken in this proje
 **4. Logs**
 1. Log files from analysis steps
 
+**5. Scratch**
+1. Test files to be deleted later
+
 ---
 
 ### Deliverables:
