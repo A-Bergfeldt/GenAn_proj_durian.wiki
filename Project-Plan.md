@@ -57,7 +57,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 | | Trinity | 7 h | - | Start run on 19/4 --> Must be done before BRAKER | 
 | 17 | BRAKER runs | ? (10 h) | - | Run before end of 25/4 |
 | | Blast2GO | ? | - | Planned to take all of 16/4 | 
-| 18 | STAR alignment 1 h | - | - |
+| 18 | STAR alignment | 1 h | - | - |
 | | DESeq2 | ? | - | Unclear on time to finish, calculated to take all of 26/4
 | | Pathway analysis | ? | - | Blast2GO (and KEGG) for pathway analysis |
 | | Presentation | - | - | Prepare presentation if results are ready, otherwise there is time to spare | 
