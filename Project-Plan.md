@@ -31,12 +31,11 @@ The project plan is a summary of intended steps that will be taken in this proje
 
 #### **Transcriptomic analysis**
 **1. Differential expression analyses**
-1. Quality control of transcriptome reads using FastQC
-2. Assembly of transcriptome reads using Trinity
-3. Align RNA data with STAR
-4. Count reads with HTSeq
-5. Identification of differentially expressed genes using DESeq2
-6. Gene ontology and pathway analysis of differentially expressed genes using eggNOG-mapper
+1. Assembly of transcriptome reads using Trinity
+2. Align RNA data with STAR
+3. Count reads with HTSeq
+4. Identification of differentially expressed genes using DESeq2
+5. Gene ontology and pathway analysis of differentially expressed genes using eggNOG-mapper
 
 ---
 
@@ -54,7 +53,6 @@ The project plan is a summary of intended steps that will be taken in this proje
 | | BWA alignment | 8 h | - | Alignemnt of Illumina reads to PacBio --> BAM file | 
 | 16 | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
 | | QUAST - QC |  1 h | - | Have margin so that runs can be redone if results are bad |
-| | RNA QC --> fastQC | 1 h | - | - |
 | | Trinity | 7 h | - | Start run on 19/4 --> Must be done before BRAKER | 
 | 17 | BRAKER runs | ? (10 h) | - | Run before end of 25/4 |
 | | eggNOG-mapper -> Genome | ? | - | Planned to take all of 16/4 | 
