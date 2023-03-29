@@ -75,7 +75,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 | ----------- | ----------- | ----------- |----------- |
 | WGS | Musang King | PacBio RS II | Fruit stalk |
 | WGS |Musang King | Illumina HiSeq 2500 | Fruit stalk |
-| RNA-seq | Monthong Illumina HiSeq 2500 | Aril |
+| RNA-seq | Monthong | Illumina HiSeq 2500 | Aril |
 | RNA-seq |Monthong |Illumina HiSeq 2500 | Aril |
 | RNA-seq | Puang Manee |Illumina HiSeq 2500 | Aril |
 | RNA-seq |Monthong |Illumina HiSeq 2500 | Aril |
