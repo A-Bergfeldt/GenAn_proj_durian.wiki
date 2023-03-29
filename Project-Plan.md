@@ -56,10 +56,10 @@ The project plan is a summary of intended steps that will be taken in this proje
 | | RNA QC --> fastQC | 1 h | - | - |
 | | Trinity | 7 h | - | Start run on 19/4 --> Must be done before BRAKER | 
 | 17 | BRAKER runs | ? (10 h) | - | Run before end of 25/4 |
-| | Blast2GO | ? | - | Planned to take all of 16/4 | 
+| | eggNOG-mapper -> Genome | ? | - | Planned to take all of 16/4 | 
 | 18 | STAR alignment | 1 h | - | - |
 | | DESeq2 | ? | - | Unclear on time to finish, calculated to take all of 26/4
-| | Pathway analysis | ? | - | Blast2GO (and KEGG) for pathway analysis |
+| | Pathway analysis | ? | - | eggNOG-mapper for pathway analysis |
 | | Presentation | - | - | Prepare presentation if results are ready, otherwise there is time to spare | 
 | 19 | Extra time | - | - |If plan needs to be skewed or steps added extra time exists |
 | 20 | Deadline | - | - | Last day to hand in presentation 17/5 |
