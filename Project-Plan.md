@@ -17,8 +17,8 @@ The project plan is a summary of intended steps that will be taken in this proje
 
 **2. Genome assembly of PacBio reads**
 1. Assembly of PacBio reads using Canu
-2. Detect and mask repeats with RepeatMasker / Polishing of PacBio assembly using Arrow, order unclear
-3. Correction of PacBio assembly using Illumina reads using Pilon
+2/3. Detect and mask repeats with RepeatMasker / Polishing of PacBio assembly using Arrow, order unclear
+4. Correction of PacBio assembly using Illumina reads using Pilon
 
 **3. Assembly quality assessment**
 1. Quality assessment of the genome assembly using QUAST
