@@ -17,7 +17,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 
 **2. Genome assembly of PacBio reads**
 1. Assembly of PacBio reads using Canu
-2. Detect and mask repeats with RepeatMasker
+2. Detect and mask repeats with RepeatMasker / Polishing of PacBio assembly using Arrow, order unclear
 3. Correction of PacBio assembly using Illumina reads using Pilon
 
 **3. Assembly quality assessment**
@@ -45,6 +45,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 | | Start Canu runs| 40 h | Directory structure | Prepare for at least 1 failed run |
 | 14 | Finish Canu runs if needed | ? | - | If not needed --> take a break (Easter)|
 | 15 | Run RepeatMasker on Canu data | ? | Pre-pro Illumina | No info about runtime in manual, do this early to avoid bottleneck |
+| | Run Arrow | ? |Pre-pro Illumina | Maybe this should hbe done before repeat masking?? Ask TA |
 | | Preprocessing of Illumina reads | 5 h (?)| RepeatMasker runs | This might not be needed, check with TA |
 | | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
 | | QUAST - QC |  1 h | - | Have margin so that runs can be redone if results are bad |
