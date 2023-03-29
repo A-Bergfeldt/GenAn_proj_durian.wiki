@@ -27,7 +27,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 
 **4. Structural and functional annotation** (This is done after 1.2 of Transcriptomic Analysis)
 1. Structural annotation of the genome assembly using BRAKER 
-2. Functional annotation of the genome using Blast2GO
+2. Functional annotation of the genome using eggNOG-mapper
 
 #### **Transcriptomic analysis**
 **1. Differential expression analyses**
@@ -35,7 +35,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 2. Assembly of transcriptome reads using Trinity
 3. Align RNA data with STAR
 4. Identification of differentially expressed genes using DESeq2
-5. Gene ontology and pathway analysis of differentially expressed genes using Blast2GO and KEGG
+5. Gene ontology and pathway analysis of differentially expressed genes using eggNOG-mapper
 
 ---
 
