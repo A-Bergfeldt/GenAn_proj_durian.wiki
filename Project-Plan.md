@@ -25,7 +25,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 **3. Assembly quality assessment**
 1. Quality assessment of the genome assembly using QUAST
 
-**4. Structural and functional annotation** (This is done after 1.2 of Transcriptomic Analysis)
+**4. Structural and functional annotation** (This is done after 1.1 of Transcriptomic Analysis)
 1. Structural annotation of the genome assembly using BRAKER 
 2. Functional annotation of the genome using eggNOG-mapper
 
@@ -68,7 +68,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 
 ### Potential bottlenecks
 * Step 2.1 of the draft genome assembly involving Canu is estimated to take ~17 hours. Making sure that the code for this step works before submitting the batch job is essential in order to not waste several days of working time.
-* The other step that might take a lot of time if everything does not go smoothly is step step 1.2 of the transcriptomic analysis. It is estimated that Trinity will run for ~5.5 hours. For the same reasons to why running Canu can be problematic if the code does not work, Trinity can be a bottleneck too.
+* The other step that might take a lot of time if everything does not go smoothly is step step 1.1 of the transcriptomic analysis. It is estimated that Trinity will run for ~5.5 hours. For the same reasons to why running Canu can be problematic if the code does not work, Trinity can be a bottleneck too, as BRAKER cannot be run before Trinity is done.
  
 ---
 
