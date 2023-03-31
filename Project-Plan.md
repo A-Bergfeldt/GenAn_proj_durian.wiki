@@ -17,10 +17,10 @@ The project plan is a summary of intended steps that will be taken in this proje
 
 **2. Genome assembly of PacBio reads**
 1. Assembly of PacBio reads using Canu
-2. Polishing of PacBio assembly using Arrow - OPTIONAL (just for fun)
-3. Detect and mask repeats with RepeatMasker 
-4. Align Illumina reads to genome using BWA
-4. Correction of PacBio assembly using Illumina reads using Pilon, and BAM file from 2.4
+2. Polishing of PacBio assembly using Arrow - OPTIONAL (just for fun) 
+3. Align Illumina reads to genome using BWA
+4. Detect and mask repeats with RepeatMasker
+5. Correction of PacBio assembly using Illumina reads using Pilon, and BAM file from 2.4
 
 **3. Assembly quality assessment**
 1. Quality assessment of the genome assembly using QUAST
@@ -48,8 +48,8 @@ The project plan is a summary of intended steps that will be taken in this proje
 | | Start Canu runs| 40 h | Directory structure | Prepare for at least 1 failed run |
 | 14 | Finish Canu runs if needed | ? | - | If not needed --> take a break (Easter)|
 | 15 | Run Arrow | ? |Pre-pro Illumina  | OPTIONAL |
-| | Run RepeatMasker on Canu data | ? | Pre-pro Illumina | No info about runtime in manual, do this early to avoid bottleneck |
-| | Preprocessing of Illumina reads | 5 h (?)| RepeatMasker/Arrow runs | - |
+| | Preprocessing of Illumina reads | 5 h (?)| - | - |
+| | Run RepeatMasker on Canu/Illumina data | ? | - | No info about runtime in manual, do this early to avoid bottleneck |
 | | BWA alignment | 8 h | - | Alignemnt of Illumina reads to PacBio --> BAM file | 
 | 16 | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
 | | QUAST - QC |  1 h | - | Have margin so that runs can be redone if results are bad |
