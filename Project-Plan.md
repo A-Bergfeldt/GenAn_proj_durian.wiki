@@ -10,14 +10,14 @@ The project plan is a summary of intended steps that will be taken in this proje
  
 ### Methodology:
 #### **Draft Genome Assembly**
-**1. Reads preprocessing** - OPTIONAL
+**1. Reads preprocessing**
 1. Quality control of Illumina reads using FastQC
 2. Trimming of Illumina reads using Trimmomatic
 3. Quality check of trimmed reads using FastQC
 
 **2. Genome assembly of PacBio reads**
 1. Assembly of PacBio reads using Canu
-2. Polishing of PacBio assembly using Arrow - OPTIONAL
+2. Polishing of PacBio assembly using Arrow - OPTIONAL (just for fun)
 3. Detect and mask repeats with RepeatMasker 
 4. Align Illumina reads to genome using BWA
 4. Correction of PacBio assembly using Illumina reads using Pilon, and BAM file from 2.4
