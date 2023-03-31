@@ -2,9 +2,9 @@
 The project plan is a summary of intended steps that will be taken in this project. It features a summary of the project and it's goals. Step that have been/ are planned to be taken in order to reach an answer to the formulated goal of the project. Estimates of how long each step will take what of these steps might be bottlenecks, and a general time-frame for when the step should be taken.
 
 # The Plan
-**Project Title**: Draft genome assembly and transcriptomic analysis of Durio zibethinus Musang King cultivar
+**Project Title**: Draft genome assembly and transcriptomic analysis of a part of the genome of the Durio zibethinus Musang King cultivar
 
-**Goal with Project**: To generate a high-quality draft genome assembly of the Durio zibethinus Musang King cultivar, and to perform transcriptomic analysis to investigate the differential expression of genes in different plant organs from two different Durio zibethinus cultivars.
+**Goal with Project**: To generate a high-quality draft genome assembly of scaffold 10 for Durio zibethinus Musang King cultivar, and to perform transcriptomic analysis to investigate the differential expression of genes in different plant organs from two different Durio zibethinus cultivars.
 
 ---
  
@@ -49,7 +49,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 | 14 | Finish Canu runs if needed | ? | - | If not needed --> take a break (Easter)|
 | 15 | Run Arrow | ? |Pre-pro Illumina  | OPTIONAL |
 | | Run RepeatMasker on Canu data | ? | Pre-pro Illumina | No info about runtime in manual, do this early to avoid bottleneck |
-| | Preprocessing of Illumina reads | 5 h (?)| RepeatMasker/Arrow runs | OPTIONAL |
+| | Preprocessing of Illumina reads | 5 h (?)| RepeatMasker/Arrow runs | - |
 | | BWA alignment | 8 h | - | Alignemnt of Illumina reads to PacBio --> BAM file | 
 | 16 | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
 | | QUAST - QC |  1 h | - | Have margin so that runs can be redone if results are bad |
