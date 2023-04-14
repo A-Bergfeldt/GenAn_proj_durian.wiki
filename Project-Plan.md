@@ -17,17 +17,16 @@ The project plan is a summary of intended steps that will be taken in this proje
 
 **2. Genome assembly of PacBio reads**
 1. Assembly of PacBio reads using Canu
-2. Polishing of PacBio assembly using Arrow - OPTIONAL (just for fun) 
-3. Align Illumina reads to genome using BWA
-4. Detect and mask repeats with RepeatMasker
-5. Correction of PacBio assembly using Illumina reads using Pilon, and BAM file from 2.4
+2. Align Illumina reads to genome using BWA
+3. Correction of PacBio assembly using Illumina reads using Pilon, and BAM file from 2.4
 
 **3. Assembly quality assessment**
 1. Quality assessment of the genome assembly using QUAST
 
 **4. Structural and functional annotation** (This is done after 1.1 of Transcriptomic Analysis)
-1. Structural annotation of the genome assembly using BRAKER 
-2. Functional annotation of the genome using eggNOG-mapper
+1. Detect and mask repeats with RepeatMasker
+2. Structural annotation of the genome assembly using BRAKER 
+3. Functional annotation of the genome using eggNOG-mapper
 
 #### **Transcriptomic Analysis**
 **1. Differential expression analyses**
@@ -49,10 +48,10 @@ The project plan is a summary of intended steps that will be taken in this proje
 | 14 | Finish Canu runs if needed | ? | - | If not needed --> take a break (Easter)|
 | 15 | Run Arrow | ? |Pre-pro Illumina  | OPTIONAL |
 | | Preprocessing of Illumina reads | 5 h (?)| - | - |
-| | Run RepeatMasker on Canu/Illumina data | ? | - | No info about runtime in manual, do this early to avoid bottleneck |
 | | BWA alignment | 8 h | - | Alignemnt of Illumina reads to PacBio --> BAM file | 
-| 16 | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
-| | QUAST - QC |  1 h | - | Have margin so that runs can be redone if results are bad |
+| | Pilon | 1.5 h | - | Both Illumina and PacBio processes must be done before this |
+| 16 | QUAST - QC |  1 h | - | Have margin so that runs can be redone if results are bad |
+| | Run RepeatMasker on Canu/Illumina data | ? | - |  |
 | | Trinity | 7 h | - | Start run on 19/4 --> Must be done before BRAKER | 
 | 17 | BRAKER runs | ? (10 h) | - | Run before end of 25/4 |
 | | eggNOG-mapper -> Genome | ? | - | Planned to take all of 16/4 | 
