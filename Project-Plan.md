@@ -18,7 +18,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 **2. Genome assembly of PacBio reads**
 1. Assembly of PacBio reads using Canu
 2. Align Illumina reads to genome using BWA
-3. Correction of PacBio assembly using Illumina reads using Pilon, and BAM file from 2.4
+3. Correction of PacBio assembly using Illumina reads using Pilon, and BAM file from 2.2
 
 **3. Assembly quality assessment**
 1. Quality assessment of the genome assembly using QUAST
