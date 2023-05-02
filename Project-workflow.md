@@ -1,0 +1,1 @@
+## This is the page for information about each of the steps taken in the genome analysis project, along with some thoughts and (maybe) answers to student manual qustions.
