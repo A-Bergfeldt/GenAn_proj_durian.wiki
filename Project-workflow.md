@@ -1,4 +1,4 @@
-# This is the hub for information about each of the steps taken in the genome analysis project, with a short summary of what they entail.
+## This is the hub for information about each of the steps taken in the genome analysis project, with a short summary of what they entail.
 
 ## [1. General introduction and Reads Preprocessing](https://github.com/A-Bergfeldt/GenAn_proj_durian/wiki/1.--General-introduction,-and-Reads-Preprocessing)
 
