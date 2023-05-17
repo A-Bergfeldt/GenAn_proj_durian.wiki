@@ -34,7 +34,7 @@ The project plan is a summary of intended steps that will be taken in this proje
 2. Align RNA data with STAR
 3. Count reads with HTSeq
 4. Identification of differentially expressed genes using DESeq2
-5. Gene ontology and pathway analysis of differentially expressed genes using eggNOG-mapper
+5. Interpretation of differential expression analysis using eggNOG-mapper
 
 ---
 
